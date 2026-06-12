@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_tamu_urban_print",
+  "source_file": "TAMU_scholarship.sas",
+  "source_blob_sha": "7351e2d",
+  "source_commit": "7351e2da42958e8e44ee53b3e7da6c6d1ab6f0db",
+  "tier": "real_data",
+  "notes": "First section of TAMU_scholarship.sas: PROC FORMAT defines city group labels, PROC PRINT filters Texas county data for counties with >100% urban population (pct_city > 1). All-texas dataset recreated as inline DATALINES from all_texas.sas7bdat schema. Path rewrite: /folders/myfolders/ libname replaced with inline DATA step."
+}

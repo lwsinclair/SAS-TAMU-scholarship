@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_tamu_scholarship_pipeline",
+  "source_file": "TAMU_scholarship.sas",
+  "source_blob_sha": "7351e2d",
+  "source_commit": "7351e2da42958e8e44ee53b3e7da6c6d1ab6f0db",
+  "tier": "real_data",
+  "notes": "Full pipeline from TAMU_scholarship.sas: wide-to-narrow reshape using arrays, BY-group merge with funds lookup, PROC TRANSPOSE to pivot category labels, final DATA step to aggregate academic/emergency/total amounts per student, PROC CONTENTS and PROC PRINT. Datasets tamu_scholarships and funds_list recreated as inline DATALINES from sas7bdat schema. Array colon-modifier (fund:) replaced with explicit variable list (fund1-fund5) — Jenner mechanical rewrite. sum(of fund_amount{i}) replaced with fund_amount{i} for the per-award lookup."
+}

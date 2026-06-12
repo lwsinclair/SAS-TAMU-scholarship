@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T17:07:37.980691+00:00",
+  "_captured_run_id": "r_019ebccc9d8f7050a4628145e525c035",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote all_texas (8 rows, 9 columns).",
+    "NOTE: FORMAT $groupfmt defined (4 ranges).",
+    "NOTE: PROC PRINT completed: 2 observations printed, 9 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

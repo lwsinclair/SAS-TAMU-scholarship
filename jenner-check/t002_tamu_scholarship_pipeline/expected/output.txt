@@ -1,0 +1,51 @@
+                                        Descriptor portion of the final data set                                        
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: scholarship_funds
+Observations:  5
+Variables:     23
+
+Variables (in creation order):
+
+  #  Variable     Type    Len  Format  Label
+---  -----------  ----  -----  ------  ------------------
+  1  student_id    Num      8          student_id
+  2  FUND_TYPE1   Char    200          FUND_TYPE1
+  3  FUND_TYPE2   Char     20          FUND_TYPE2
+  4  FUND_TYPE3   Char     20          FUND_TYPE3
+  5  name         Char     40          name
+  6  major        Char     30          major
+  7  fund1        Char     10          fund1
+  8  fund2        Char     10          fund2
+  9  fund3         Num     10          fund3
+ 10  fund4         Num     10          fund4
+ 11  fund5         Num     10          fund5
+ 12  amount1       Num      8          amount1
+ 13  amount2       Num      8          amount2
+ 14  amount3       Num      8          amount3
+ 15  amount4       Num      8          amount4
+ 16  amount5       Num      8          amount5
+ 17  FUND_TYPE4    Num      8          FUND_TYPE4
+ 18  FUND_TYPE5    Num      8          FUND_TYPE5
+ 19  fund_ctr      Num      8          fund_ctr
+ 20  i             Num      8          i
+ 21  funds_acad    Num      8          Academic amount
+ 22  funds_emerg   Num      8          Emergency amount
+ 23  funds_tot     Num      8          Total Scholarships
+
+-------------------------------------------------------------------------------
+
+                                           Data portion of the final data set                                           
+
+
+student_id          name                    major  Academic amount  Emergency amount  Total Scholarships
+----------  ------------  -----------------------  ---------------  ----------------  ------------------
+      1001  Jane Smith    Computer Science                    1500                 .                4500
+      1002  Bob Johnson   Mechanical Engineering                 .              2000                5500
+      1003  Maria Garcia  Biology                             4000                 .                5800
+      1004  Wei Chen      Electrical Engineering              2500              3500                7200
+      1005  Alex Brown    Business Administration                .                 .                2000
+

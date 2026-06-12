@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T17:08:25.578334+00:00",
+  "_captured_run_id": "r_019ebccd428f7f52a34159f5786371ba",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote tamu_scholarships (5 rows, 13 columns).",
+    "NOTE: Wrote funds_list (5 rows, 2 columns).",
+    "NOTE: Wrote student_funds (11 rows, 3 columns).",
+    "NOTE: Created 5 rows.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

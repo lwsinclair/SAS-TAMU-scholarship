@@ -1,0 +1,8 @@
+                                          Rows with over 100% urban population                                          
+
+
+COUNTY_NAME                      CITYLIST  CITY_GROUP  TOTAL_CASES  TOTAL_DEATHS  COUNTY_POPULATION  PCT_CITY  PCT_CASES  PCT_DEATH
+-----------  ----------------------------  ----------  -----------  ------------  -----------------  --------  ---------  ---------
+Hays         Kyle, San Marcos, Buda        2 - 9              8000            90             240000      1.05      0.033      0.015
+Blanco       Johnson City, Round Mountain  1                   500             8              12000       1.1      0.042      0.017
+
